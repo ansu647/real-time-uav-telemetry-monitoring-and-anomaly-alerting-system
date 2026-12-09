@@ -1,5 +1,7 @@
 # Real-Time UAV Telemetry Monitoring and Anomaly Alerting System
 
+[![CI](https://github.com/ansu647/real-time-uav-telemetry-monitoring-and-anomaly-alerting-system/actions/workflows/ci.yml/badge.svg)](https://github.com/ansu647/real-time-uav-telemetry-monitoring-and-anomaly-alerting-system/actions/workflows/ci.yml)
+
 A student-level post-flight PX4 `.ulg` flight-log analysis and recorded-log replay prototype that parses available telemetry channels, visualizes time-series signals, evaluates configurable rule-based anomaly indicators, and exports formula-safe CSV data.
 
 **Live Demo:** https://uav-telemetry-anomaly-system.onrender.com *(Hosted on Render Free — `512 MB` RAM / `0.1` CPU; spins down after ~15 min idle and wakes in ~60 s; deployed `2026-12-09`. Includes preloaded recorded PX4 sample logs and ephemeral `.ulg` upload up to 10 MB without persistent disk storage.)*

@@ -20,7 +20,7 @@
 
 ## 2026-12-09 — GitHub Publication & Render Free Deployment Verified
 - Added MIT `LICENSE` and published public repository: `https://github.com/ansu647/real-time-uav-telemetry-monitoring-and-anomaly-alerting-system` (`main`).
-- Moved `.github/workflows/ci.yml` to `docs/ci-workflow.yml` because the active `gh` CLI token lacked `workflow` OAuth scope.
+- Moved `.github/workflows/ci.yml` to `docs/ci-workflow.yml` initially because the prior `gh` CLI token lacked `workflow` OAuth scope; after refreshing `gh` auth with `workflow` scope, restored `.github/workflows/ci.yml` (`b01434c`) and verified GitHub Actions run `48354201112` passed (`backend-test-and-lint: success`, `frontend-typecheck-and-build: success`).
 - Verified live Render Free Web Service at `https://uav-telemetry-anomaly-system.onrender.com`:
   - `GET /` (`200`), `GET /telemetry/demo` SPA fallback (`200`), `GET /health` (`200`, `public_demo_mode: true`), `GET /api/samples` (`2` samples), `GET /api/flights/px4-sitl-events` (`69` topics, `14` channels), `POST /evaluate` (`7` alerts on sensitive preset, then reset), `GET /export.csv`, bounded synthetic `.ulg` upload (`200`) + delete (`200`), and invalid extension rejection (`400`).
   - Verified live React + Plotly UI render in headless Chrome (`1440×1080`).
