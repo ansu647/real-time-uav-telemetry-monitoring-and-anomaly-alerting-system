@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: uav-telemetry-anomaly-system
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PUBLIC_DEMO_MODE
+        value: "true"
+      - key: ALLOW_REMOTE_UPLOADS
+        value: "true"
+      - key: MAX_UPLOAD_MB
+        value: "10"
+      - key: SQLITE_DB_PATH
+        value: /tmp/uav_telemetry.db
