@@ -1,5 +1,6 @@
 # State
 
-- **Active Phase:** Phase 6 Complete — Avionics Flight-Data Console UI Redesign verified
-- **Status:** Local demo running on http://127.0.0.1:8001; ready for publication/deployment approval
+- **Active Phase:** Phase 6 Complete — Published to GitHub and verified live on Render Free
+- **Live URL:** https://uav-telemetry-anomaly-system.onrender.com
+- **Repository:** https://github.com/ansu647/real-time-uav-telemetry-monitoring-and-anomaly-alerting-system
 - **Last Updated:** 2026-12-09

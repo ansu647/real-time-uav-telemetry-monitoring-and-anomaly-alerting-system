@@ -17,3 +17,10 @@
 - Added per-plot `Focus` expand mode, accessible `min/max/avg` summary lines, and color+dash trace differentiation in `PlotlyChart.tsx`; removed unused `ReplayBar.tsx`.
 - Saved baseline (`baseline-desktop.png`, `baseline-mobile.png`) and redesigned (`desktop-overview.png`, `mobile-detail.png`) screenshots in `docs/screenshots/`.
 - Limitation recorded: `gsd-ui-auditor` and `gsd-code-reviewer` subagent calls during Phase 6 hit `RESOURCE_EXHAUSTED (code 429)` quota; performed manual visual screenshot inspection, live HTTP endpoint verification on `http://127.0.0.1:8001`, `ruff check`, `pytest`, and `tsc -b && vite build`.
+
+## 2026-12-09 — GitHub Publication & Render Free Deployment Verified
+- Added MIT `LICENSE` and published public repository: `https://github.com/ansu647/real-time-uav-telemetry-monitoring-and-anomaly-alerting-system` (`main`).
+- Moved `.github/workflows/ci.yml` to `docs/ci-workflow.yml` because the active `gh` CLI token lacked `workflow` OAuth scope.
+- Verified live Render Free Web Service at `https://uav-telemetry-anomaly-system.onrender.com`:
+  - `GET /` (`200`), `GET /telemetry/demo` SPA fallback (`200`), `GET /health` (`200`, `public_demo_mode: true`), `GET /api/samples` (`2` samples), `GET /api/flights/px4-sitl-events` (`69` topics, `14` channels), `POST /evaluate` (`7` alerts on sensitive preset, then reset), `GET /export.csv`, bounded synthetic `.ulg` upload (`200`) + delete (`200`), and invalid extension rejection (`400`).
+  - Verified live React + Plotly UI render in headless Chrome (`1440×1080`).

@@ -2,7 +2,7 @@
 
 A student-level post-flight PX4 `.ulg` flight-log analysis and recorded-log replay prototype that parses available telemetry channels, visualizes time-series signals, evaluates configurable rule-based anomaly indicators, and exports formula-safe CSV data.
 
-**Demo:** Deployment pending
+**Live Demo:** https://uav-telemetry-anomaly-system.onrender.com *(Hosted on Render Free — `512 MB` RAM / `0.1` CPU; spins down after ~15 min idle and wakes in ~60 s; deployed `2026-12-09`. Includes preloaded recorded PX4 sample logs and ephemeral `.ulg` upload up to 10 MB without persistent disk storage.)*
 
 > **Scope & Safety Notice:** This is a read-only post-flight recorded-log analysis and replay prototype—not a live ground control station, flight controller, or certified flight-safety diagnostic system. It never connects to physical UAV hardware or transmits flight commands.
 
